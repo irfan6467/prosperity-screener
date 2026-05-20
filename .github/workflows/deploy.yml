@@ -1,0 +1,25 @@
+name: deploy
+
+on:
+  push:
+    branches: [main]
+
+jobs:
+  backend:
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: benc-uk/workflow-dispatch@v1
+        if: ${{ contains('Mon Tue Wed Thu Fri', format('{0}', github.event.head_commit.timestamp)) }}
+      - run: railway up
+        env:
+          RAILWAY_TOKEN: ${{ secrets.RAILWAY_TOKEN }}
+
+  frontend:
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: npm install --prefix frontend
+      - run: npx vercel deploy --prod --token=${{ secrets.VERCEL_TOKEN }}

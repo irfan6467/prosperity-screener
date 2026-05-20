@@ -1,0 +1,12 @@
+{
+  "agents": [
+    {"id": "data-agent", "owns": ["core/", "data/"], "model": "o4-mini"},
+    {"id": "screener-agent", "owns": ["screeners/"], "model": "o4-mini"},
+    {"id": "regime-agent", "owns": ["regime/"], "model": "o4-mini"},
+    {"id": "risk-agent", "owns": ["risk/"], "model": "o4-mini"},
+    {"id": "exec-agent", "owns": ["orders/", "ghost/"], "model": "o4-mini"},
+    {"id": "scheduler-agent", "owns": ["scheduler/"], "model": "o4-mini"},
+    {"id": "api-agent", "owns": ["api/"], "model": "o4-mini"},
+    {"id": "frontend-agent", "owns": ["frontend/src/"], "model": "o4-mini"}
+  ]
+}

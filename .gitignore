@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+ghost/kill_log.csv
+ghost/paper_trades.csv
+ghost/ghost_portfolio.csv
+ghost/alpha_*.csv
+data/cache/
+data/eod/
+*.parquet
+node_modules/
+frontend/build/

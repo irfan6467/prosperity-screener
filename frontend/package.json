@@ -1,0 +1,22 @@
+{
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build"
+  },
+  "dependencies": {
+    "@tanstack/react-query": "latest",
+    "@types/node": "latest",
+    "@types/react": "latest",
+    "axios": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "react-window": "latest",
+    "recharts": "latest",
+    "tailwindcss": "latest",
+    "typescript": "latest",
+    "zustand": "latest"
+  },
+  "devDependencies": {
+    "react-scripts": "latest"
+  }
+}
